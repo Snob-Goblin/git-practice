@@ -1,3 +1,4 @@
 My first Git project
 I am learning Linux and Git
 This change belongs to the feature branch
+I can now use GitHub!
